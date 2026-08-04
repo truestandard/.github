@@ -1,24 +1,29 @@
 ## TrueStandard Labs
 
-Four products, one conviction: an answer is only worth as much as the sources behind it.
+TrueStandard Labs is a venture studio. We build and run our own products in AI, productivity, and health and fitness.
 
-Modern AI is very good at sounding certain and very bad at showing its work. Everything we build does the opposite. Every claim carries a citation you can click, a timestamp you can check, or a second model that disagreed.
+No clients. No outside money. No employees. One founder and a lot of agents.
 
-### Products
+AI got very good at sounding right. It never got good at showing why. So every product here shows its work. The study behind the claim. The timestamp in the video. The operator who actually said it. The model that disagreed.
 
-| Product | What it does |
-|---|---|
-| **[Precis](https://precis.health)** · Health intelligence | Scores what the top longevity experts actually agree on, with the study and the video timestamp behind every claim. |
-| **[TrueStandard](https://truestandard.ai)** · AI verification | Checks every claim in your draft before your readers do. Four frontier models from four vendors run in parallel, so one model's blind spot gets caught by the others. |
-| **[Gavel](https://usegavel.com)** · Decision support | Answers product and go-to-market decisions with clickable citations to named operators, and shows you where they disagree instead of averaging them. |
-| **[Taffy](https://taffysearch.com)** · Channel search | Turns any YouTube channel into something you can ask questions of. Every transcript, every comment, one search box. |
+### AI
 
-### How this gets built
+**[TrueStandard](https://truestandard.ai)** — Check every claim in your draft before your readers do. Four frontier models from four different vendors read it at the same time, so a blind spot in one training set gets caught by the others. You get a verdict, a claim-by-claim audit, and the places the models don't agree.
 
-A solo founder and a lot of agents. No employees. The tooling that runs marketing, research, and content across all four products is itself a product decision: if the thesis is that AI needs verification to be trusted, the company had better be run that way too.
+### Productivity
 
-Built by [Arun Agrahri](https://agrahri.com).
+**[Gavel](https://usegavel.com)** — Stop getting generic AI advice on the decisions that matter. Every answer cites an operator who has actually shipped, and links back to the source. When two of them disagree, you see both, then a call for your situation.
+
+**[Taffy](https://taffysearch.com)** — Turn any YouTube channel into something you can ask. Every transcript and every comment, indexed, so "which episode was that in" takes one question instead of an afternoon.
+
+### Health and fitness
+
+**[Precis](https://precis.health)** — The longevity experts contradict each other and the science keeps moving. Precis scores what they actually agree on across 3,400+ videos and 1,000+ guest researchers, with the study and the video timestamp behind every claim.
 
 ---
+
+We ship small, we ship often, and we use everything we make.
+
+Built by [Arun Agrahri](https://agrahri.com).
 
 <sub>© TrueStandard Labs LLC</sub>
